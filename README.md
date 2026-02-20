@@ -14,8 +14,6 @@ Geo IP Tracker is a web app that lets you look up any IP address and see where i
 
 ![Geo IP Tracker home](./screenshots/home.png)
 
-Place your screenshots in the `screenshots/` folder as `login.png` and `home.png` if they are not there already.
-
 ## Setup
 
 1. **Install dependencies**
